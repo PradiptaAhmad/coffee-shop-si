@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #F5EFE6;
+  --color-surface: #FAF7F2;
+  --color-band: #EDE4D5;
+  --color-espresso: #231915;
+  --color-hairline: #DDD3C5;
+  --color-ink: #231915;
+  --color-muted: #6E5D52;
+  --color-terracotta: #B85D3B;
+  --color-terracotta-hover: #9A492B;
+  --color-error: #A63A2B;
+
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --bg-canvas: #F5EFE6;
+  --bg-surface: #FAF7F2;
+  --bg-band: #EDE4D5;
+  --bg-espresso: #231915;
+  --border-hairline: #DDD3C5;
+  --text-primary: #231915;
+  --text-muted: #6E5D52;
+  --accent-primary: #B85D3B;
+  --accent-hover: #9A492B;
+  --status-error: #A63A2B;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  position: relative;
+}
+
+/* Tactile unbleached paper grain overlay */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

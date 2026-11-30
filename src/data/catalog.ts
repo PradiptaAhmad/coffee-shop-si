@@ -1,0 +1,280 @@
+import type { CategoryFilter, Product } from '../types/shop';
+
+export const CATEGORY_TABS: { id: CategoryFilter; label: string }[] = [
+  { id: 'all', label: 'All' },
+  { id: 'bean', label: 'Roastery Beans' },
+  { id: 'drink', label: 'Cafe Drinks' },
+  { id: 'gear', label: 'Brewing Gear' },
+  { id: 'pastry', label: 'Pastry' },
+];
+
+export const CATALOG: Product[] = [
+  // Roastery Beans (4)
+  {
+    id: 'bean-aceh-gayo',
+    slug: 'aceh-gayo-pantang-musara',
+    kind: 'bean',
+    name: 'Aceh Gayo Pantan Musara',
+    subtitle: 'Takengon, Sumatra · 1,600 MASL',
+    description:
+      'Smallholder Bourbon and Abyssinia lots washed in cool mountain spring water and dried on raised bamboo beds. Balanced sweetness with a silky cacao finish.',
+    basePrice: 145000,
+    image: '/images/bean-aceh-gayo.jpg',
+    featured: true,
+    origin: 'Aceh Gayo, Indonesia',
+    process: 'Washed',
+    roastLevel: 'Medium',
+    tastingNotes: ['Dark Chocolate', 'Palm Sugar', 'Candied Orange'],
+    weightOptions: [
+      { label: '200g', priceDelta: 0 },
+      { label: '500g', priceDelta: 185000 },
+      { label: '1kg', priceDelta: 360000 },
+    ],
+    grindOptions: ['Whole Bean', 'Pour Over', 'Espresso', 'French Press'],
+  },
+  {
+    id: 'bean-ethiopia-yirgacheffe',
+    slug: 'ethiopia-yirgacheffe-worka',
+    kind: 'bean',
+    name: 'Ethiopia Yirgacheffe Worka',
+    subtitle: 'Gedeb District · 2,050 MASL',
+    description:
+      'High-elevation heirloom cherries sun-dried whole on raised beds and roasted light to preserve wild berry aromatics and stone-fruit clarity.',
+    basePrice: 175000,
+    image: '/images/bean-ethiopia-yirgacheffe.jpg',
+    origin: 'Yirgacheffe, Ethiopia',
+    process: 'Natural',
+    roastLevel: 'Light',
+    tastingNotes: ['Blueberry', 'White Peach', 'Jasmine Tea'],
+    weightOptions: [
+      { label: '200g', priceDelta: 0 },
+      { label: '500g', priceDelta: 225000 },
+      { label: '1kg', priceDelta: 430000 },
+    ],
+    grindOptions: ['Whole Bean', 'Pour Over', 'Espresso', 'French Press'],
+  },
+  {
+    id: 'bean-flores-manggarai',
+    slug: 'flores-manggarai-juriano',
+    kind: 'bean',
+    name: 'Flores Manggarai Volcanic',
+    subtitle: 'Ruteng Highlands · 1,550 MASL',
+    description:
+      'Grown in mineral-rich volcanic soil and honey-processed for syrupy body. Developed slightly further for rich espresso crema and milk-friendly depth.',
+    basePrice: 150000,
+    image: '/images/bean-flores-manggarai.jpg',
+    origin: 'Flores Manggarai, Indonesia',
+    process: 'Honey',
+    roastLevel: 'Dark',
+    tastingNotes: ['Roasted Hazelnut', 'Molasses', 'Spiced Cacao'],
+    weightOptions: [
+      { label: '200g', priceDelta: 0 },
+      { label: '500g', priceDelta: 190000 },
+      { label: '1kg', priceDelta: 370000 },
+    ],
+    grindOptions: ['Whole Bean', 'Pour Over', 'Espresso', 'French Press'],
+  },
+  {
+    id: 'bean-colombia-huila',
+    slug: 'colombia-huila-finca-el-paraiso',
+    kind: 'bean',
+    name: 'Colombia Huila Pink Bourbon',
+    subtitle: 'Pitalito, Huila · 1,800 MASL',
+    description:
+      '72-hour anaerobic fermentation yields vibrant tropical acidity and winey complexity, softened by a clean, honeyed finish.',
+    basePrice: 185000,
+    image: '/images/bean-colombia-huila.jpg',
+    origin: 'Huila, Colombia',
+    process: 'Anaerobic',
+    roastLevel: 'Light',
+    tastingNotes: ['Red Plum', 'Hibiscus', 'Cacao Nib'],
+    weightOptions: [
+      { label: '200g', priceDelta: 0 },
+      { label: '500g', priceDelta: 240000 },
+      { label: '1kg', priceDelta: 465000 },
+    ],
+    grindOptions: ['Whole Bean', 'Pour Over', 'Espresso', 'French Press'],
+  },
+
+  // Cafe Drinks (4)
+  {
+    id: 'drink-sora-oat-latte',
+    slug: 'sora-signature-oat-latte',
+    kind: 'drink',
+    name: 'Sora Signature Oat Latte',
+    subtitle: 'House Double Ristretto · Barista Pour',
+    description:
+      'Velvety double ristretto of our Aceh Gayo blend textured with creamy steamed milk and finished with a whisper of raw palm sugar.',
+    basePrice: 44000,
+    image: '/images/drink-sora-oat-latte.jpg',
+    featured: true,
+    serving: 'Hot / Iced',
+    tastingNotes: ['Toasted Oat', 'Caramelized Sugar', 'Cocoa'],
+    sizeOptions: [
+      { label: 'Regular', priceDelta: 0 },
+      { label: 'Large', priceDelta: 8000 },
+    ],
+    milkOptions: [
+      { label: 'Oat Milk', priceDelta: 8000 },
+      { label: 'Fresh Milk', priceDelta: 0 },
+      { label: 'No Milk', priceDelta: 0 },
+    ],
+    sugarLevels: ['Normal', 'Less Sugar', 'No Sugar'],
+    iceLevels: ['Normal', 'Less Ice', 'No Ice'],
+  },
+  {
+    id: 'drink-yuzu-espresso-tonic',
+    slug: 'yuzu-espresso-tonic',
+    kind: 'drink',
+    name: 'Yuzu Espresso Tonic',
+    subtitle: 'Bright Citrus · Botanical Fizz',
+    description:
+      'Chilled single-origin espresso layered slowly over cold-pressed Japanese yuzu cordial and dry botanical tonic water over clear ice.',
+    basePrice: 48000,
+    image: '/images/drink-yuzu-espresso-tonic.jpg',
+    serving: 'Iced',
+    tastingNotes: ['Yuzu Peel', 'Quinine Sparkle', 'Bergamot'],
+    sizeOptions: [
+      { label: 'Regular', priceDelta: 0 },
+      { label: 'Large', priceDelta: 8000 },
+    ],
+    milkOptions: [{ label: 'No Milk', priceDelta: 0 }],
+    sugarLevels: ['Normal', 'Less Sugar', 'No Sugar'],
+    iceLevels: ['Normal', 'Less Ice', 'No Ice'],
+  },
+  {
+    id: 'drink-hojicha-dirty-latte',
+    slug: 'hojicha-dirty-latte',
+    kind: 'drink',
+    name: 'Hojicha Dirty Latte',
+    subtitle: 'Kyoto Roasted Green Tea · Espresso',
+    description:
+      'Stone-milled Kyoto hojicha whisked into chilled milk and topped with a warm shot of dark-roast espresso for nutty, layered warmth.',
+    basePrice: 46000,
+    image: '/images/drink-hojicha-dirty-latte.jpg',
+    serving: 'Hot / Iced',
+    tastingNotes: ['Roasted Tea Leaf', 'Toasted Chestnut', 'Cream'],
+    sizeOptions: [
+      { label: 'Regular', priceDelta: 0 },
+      { label: 'Large', priceDelta: 8000 },
+    ],
+    milkOptions: [
+      { label: 'Fresh Milk', priceDelta: 0 },
+      { label: 'Oat Milk', priceDelta: 8000 },
+    ],
+    sugarLevels: ['Normal', 'Less Sugar', 'No Sugar'],
+    iceLevels: ['Normal', 'Less Ice', 'No Ice'],
+  },
+  {
+    id: 'drink-v60-single-origin',
+    slug: 'v60-hand-brew-single-origin',
+    kind: 'drink',
+    name: 'V60 Single-Origin Pour Over',
+    subtitle: 'Hand-Brewed at 93°C · Rotating Micro-Lot',
+    description:
+      'Precision-poured filter coffee crafted to order from our seasonal light-roast lots, highlighting transparent fruit and floral aromatics.',
+    basePrice: 42000,
+    image: '/images/drink-v60-single-origin.jpg',
+    serving: 'Hot',
+    tastingNotes: ['Stone Fruit', 'Floral', 'Silky Finish'],
+    sizeOptions: [
+      { label: 'Regular', priceDelta: 0 },
+      { label: 'Large', priceDelta: 10000 },
+    ],
+    milkOptions: [{ label: 'No Milk', priceDelta: 0 }],
+    sugarLevels: ['No Sugar', 'Less Sugar', 'Normal'],
+    iceLevels: ['Normal', 'Less Ice', 'No Ice'],
+  },
+
+  // Brewing Gear (3)
+  {
+    id: 'gear-ceramic-v60-dripper',
+    slug: 'ceramic-v60-pour-over-dripper',
+    kind: 'gear',
+    name: 'Arita Ceramic V60 Dripper',
+    subtitle: 'Spiral-Ribbed · Heat-Retaining Porcelain',
+    description:
+      'Hand-glazed porcelain cone with internal spiral ribs that allow air to escape during bloom, encouraging crisp, even extraction.',
+    basePrice: 325000,
+    image: '/images/gear-ceramic-v60-dripper.jpg',
+    material: 'Arita Porcelain Ceramic',
+    variants: [
+      { label: 'Size 01 (1–2 Cups)', priceDelta: 0 },
+      { label: 'Size 02 (1–4 Cups)', priceDelta: 45000 },
+    ],
+  },
+  {
+    id: 'gear-matte-gooseneck-kettle',
+    slug: 'matte-gooseneck-pouring-kettle',
+    kind: 'gear',
+    name: 'Matte Gooseneck Kettle',
+    subtitle: 'Precision Flow Spout · Counterweighted Handle',
+    description:
+      'Engineered with a tapered gooseneck spout for steady laminar flow rate control and a counterbalanced walnut-accented handle.',
+    basePrice: 680000,
+    image: '/images/gear-matte-gooseneck-kettle.jpg',
+    material: '304 Stainless Steel & Walnut',
+    variants: [
+      { label: '600ml Stovetop', priceDelta: 0 },
+      { label: '800ml Variable Temp', priceDelta: 420000 },
+    ],
+  },
+  {
+    id: 'gear-glass-range-server',
+    slug: 'borosilicate-glass-range-server',
+    kind: 'gear',
+    name: 'Borosilicate Glass Server',
+    subtitle: 'Thermal Decanter · Silicone Seal Lid',
+    description:
+      'Mouth-blown borosilicate carafe with clear brew-volume markings, designed to sit directly beneath standard V60 and flat-bottom drippers.',
+    basePrice: 245000,
+    image: '/images/gear-glass-range-server.jpg',
+    material: 'Heat-Resistant Borosilicate Glass',
+    variants: [
+      { label: '360ml Carafe', priceDelta: 0 },
+      { label: '600ml Carafe', priceDelta: 55000 },
+    ],
+  },
+
+  // Pastry (3)
+  {
+    id: 'pastry-cardamom-morning-bun',
+    slug: 'cardamom-morning-bun',
+    kind: 'pastry',
+    name: 'Cardamom Morning Bun',
+    subtitle: '72-Hour Laminated Brioche · Freshly Baked',
+    description:
+      'Flaky cultured-butter laminated dough swirled with freshly cracked green cardamom, demerara sugar, and grated Valencia orange zest.',
+    basePrice: 38000,
+    image: '/images/pastry-cardamom-morning-bun.jpg',
+    featured: true,
+    allergens: ['Wheat', 'Dairy', 'Eggs'],
+    warmUpAvailable: true,
+  },
+  {
+    id: 'pastry-kouign-amann',
+    slug: 'caramelized-kouign-amann',
+    kind: 'pastry',
+    name: 'Salted Butter Kouign-Amann',
+    subtitle: 'Breton Laminated Pastry · Sea Salt Crust',
+    description:
+      'Crisp caramelized sugar shell enveloping tender, honeycombed layers of salted cultured butter and subtle sea-salt flakes.',
+    basePrice: 40000,
+    image: '/images/pastry-kouign-amann.jpg',
+    allergens: ['Wheat', 'Dairy'],
+    warmUpAvailable: true,
+  },
+  {
+    id: 'pastry-dark-chocolate-canele',
+    slug: 'dark-chocolate-canele',
+    kind: 'pastry',
+    name: 'Single-Origin Cacao Canelé',
+    subtitle: 'Beeswax Copper-Baked · Custard Center',
+    description:
+      'Baked in traditional copper molds lined with beeswax for a deeply toasted, shattering crust and a custardy dark-cacao vanilla heart.',
+    basePrice: 36000,
+    image: '/images/pastry-dark-chocolate-canele.jpg',
+    allergens: ['Wheat', 'Dairy', 'Eggs'],
+    warmUpAvailable: false,
+  },
+];
